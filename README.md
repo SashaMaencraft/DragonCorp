@@ -54,4 +54,4 @@
 
 ---
 
-© 2025 DragonCorp · Все права защищены# website-dragoncorp
+© 2027-2030 DragonCorp · Все права защищены# website-dragoncorp
